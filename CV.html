@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dit Navn - DevOps Aspirant & Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0ea5e9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            margin: 20px;
+            box-sizing: border-box;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.2rem;
+            color: var(--text-main);
+        }
+
+        .tagline {
+            color: var(--accent);
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            color: var(--text-main);
+        }
+
+        p, ul {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .badge {
+            background-color: #334155;
+            color: var(--accent);
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .visitor-counter {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        #count {
+            color: var(--accent);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Dit Navn</h1>
+            <div class="tagline">Cloud & DevOps Aspirant</div>
+        </header>
+
+        <section>
+            <h2>Om mig</h2>
+            <p>Velkommen til mit cloud-CV! Jeg er i gang med at opbygge min ekspertise inden for DevOps, automatisering og cloud-infrastruktur. Dette site er hostet i skyen og deployet automatisk via en CI/CD-pipeline.</p>
+        </section>
+
+        <section>
+            <h2>Teknologier & Værktøjer</h2>
+            <div class="skills-grid">
+                <span class="badge">Linux</span>
+                <span class="badge">Git & GitHub Actions</span>
+                <span class="badge">Terraform</span>
+                <span class="badge">Docker</span>
+                <span class="badge">AWS / Azure</span>
+                <span class="badge">Python</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Udvalgte Projekter</h2>
+            <ul>
+                <li><strong>Det Automatiserede Cloud-CV:</strong> Dette site! Bygget med IaC og automatiseret via CI/CD.</li>
+                <li><strong>Dockerized Web App:</strong> Containerisering af en simpel applikation med database-forbindelse.</li>
+            </ul>
+        </section>
+
+        <div class="visitor-counter">
+            Denne side er blevet besøgt <span id="count">1</span> gange. 
+            <!-- (Når du kobler backend på, kan dette hentes automatisk fra en database via en API) -->
+        </div>
+    </div>
+
+</body>
+</html>
